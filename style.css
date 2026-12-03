@@ -1,0 +1,122 @@
+
+* {
+    box-sizing: border-box;
+}
+h1 {
+    text-align: center;
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 0;
+    margin-bottom: 25px;
+    font-size: 25px;
+    box-shadow: 0 4px 12px rgba(219, 39, 119, 0.2);
+}
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #ffc1dc, #ffe4f1, #ffb6d5);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+form {
+    background: #fffafd;
+    width: 100%;
+    max-width: 480px;
+    padding: 35px;
+    border-radius: 20px;
+    border: 1px solid #ffd1e5;
+}
+
+h1 {
+    color: #db2777;
+    font-size: 28px;
+}
+
+label {
+    color: #4b3040;
+    font-weight: 600;
+}
+
+input[type="text"],
+input[type="email"],
+select {
+    width: 100%;
+    padding: 13px 15px;
+    margin-top: 8px;
+    margin-bottom: 18px;
+    border: 1px solid #f3b6d0;
+    border-radius: 10px;
+    outline: none;
+    font-size: 14px;
+    background: #fff5fa;
+    transition: 0.3s;
+}
+input:focus,
+select:focus {
+    border-color: #ec4899;
+    background: white;
+    box-shadow: 0 0 0 4px rgba(236, 72, 153, 0.12);
+}
+
+fieldset {
+    border: 1px solid #f5bfd7;
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 20px;
+    background: #fff2f8;
+}
+
+legend {
+    color: #db2777;
+    font-weight: bold;
+    padding: 0 8px;
+}
+
+input[type="radio"] {
+    accent-color: #ec4899;
+    margin: 10px;
+}
+
+input[type="reset"],
+input[type="submit"] {
+    padding: 13px 25px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+input[type="reset"] {
+    background: #ffe4ef;
+    color: #be185d;
+}
+
+input[type="submit"] {
+    background: linear-gradient(135deg, #f472b6, #db2777);
+    color: white;
+}
+
+input[type="reset"]:hover {
+    background: #fbcfe8;
+}
+
+input[type="submit"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(219, 39, 119, 0.3);
+}
+@media (max-width: 500px) {
+    form {
+        padding: 25px 20px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+}
